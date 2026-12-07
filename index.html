@@ -232,6 +232,7 @@ img.bad{opacity:0}
 .sxs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 44px;align-items:start;white-space:normal}
 .sxs .kv{grid-template-columns:minmax(96px,180px) minmax(0,1fr)}.sxc{padding-bottom:14px}
 .sxh{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin:16px 0 6px}.sxs>div>.sxc:first-child .sxh{margin-top:0}
+.sxn{margin:4px 0 0;font-size:12px;color:var(--mut);white-space:normal}
 .sxh i{font-style:normal;font-weight:400;text-transform:none;letter-spacing:0}
 .sxb{display:grid;grid-template-columns:auto 1fr auto auto;align-items:center;gap:12px 14px;padding:6px 0 4px;font-size:13.5px}
 .sxl{display:flex;align-items:center;gap:8px;color:var(--mut);white-space:nowrap}.sxl svg{flex:none}
@@ -2567,7 +2568,7 @@ function product(slug){
   '<button class="btn" id="pAdd">'+IC.cart+(it?"Actualizar la cesta":"Añadir a la cesta")+"</button>"+
   '<div class="two">'+(M.Cell>0?'<button class="btn wao" data-wa="1">'+IC.wa+"Preguntar</button>":"")+'<button class="btn alt" id="pShare">'+IC.share+"Compartir</button></div></div>"+ptStrip(p)+"</div>"+'<div id="pX"></div>'+"</div></div>"+
   '<div class="box dbox" id="pDescBox" hidden><div class="sec">Descripción</div><div class="desc" id="pDesc"></div></div>'+
-  '<div class="box dbox" id="pSpecBox" hidden><div class="sec">Ficha técnica</div><div class="desc"><div class="sxs" id="pSpec"></div></div></div>'+
+  '<div class="box dbox" id="pSpecBox" hidden><div class="sec">Ficha técnica</div><div class="desc"><div class="sxs" id="pSpec"></div><p class="sxn">Datos de referencia: pueden contener errores. Si alguno es clave para ti, pregúntanos antes de comprar.</p></div></div>'+
   (rel.length?'<h2>Artículos relacionados</h2><div class="rel">'+rel.map(card).join("")+"</div>":"");
  gal={slug:slug,imgs:["images/products/"+enc(slug)+"-1.webp?v="+p.v],i:0};showImg();if(TX)TX.f(slug,$("pX"));
  waMsg='Hola, me interesa el artículo "'+p.Label+'" que vi en tu sitio web. ¿Podrías darme más información?';
