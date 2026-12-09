@@ -133,8 +133,11 @@ img.bad{opacity:0}
 .pxl{margin-top:auto;padding-top:6px;font-size:12px;font-weight:500;line-height:1.25;color:var(--mut);font-variant-numeric:tabular-nums}
 .pxl s{color:var(--ink3);font-weight:600;text-decoration:line-through;text-decoration-color:var(--sale,var(--hot));text-decoration-thickness:1.5px}
 .pxl+.row{margin-top:0;padding-top:2px}
-.pxl.pup{font-size:11px;font-weight:600;letter-spacing:.01em}
-.pv .pxl{margin:2px 0 0;padding:0;font-size:14.5px}.pv .pxl.pup{font-size:12.5px}
+
+.pxl.pup{position:relative;align-self:flex-start;padding-left:10px;font-size:12px;font-weight:600;letter-spacing:.01em;color:var(--ink)}
+.pxl.pup::before{content:"";position:absolute;left:0;top:6px;bottom:0;width:3px;border-radius:2px;background:var(--pup,var(--bg))}
+.pxl.pup+.row{padding-top:5px}
+.pv .pxl{margin:2px 0 0;padding:0;font-size:14.5px}.pv .pxl.pup{font-size:13px;padding:1px 0 1px 10px;margin-top:4px}.pv .pxl.pup::before{top:0}
 :root .row.rb .price,:root .pv .price.rb{color:var(--sale,var(--hot))}
 :root[data-theme=bloque]{--sale:#d4145a}
 :root[data-theme=oceano] .row.rb .price{background:var(--hot);color:#fff}
