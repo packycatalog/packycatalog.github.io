@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html data-b="595087bd69" lang="es" data-theme="mercado"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content">
+<script>(function(w,d){var H=d.documentElement,L=location,R=L.href.split(/[?#]/)[0].replace(/a\/[^\/]+\.html$/,"").replace(/index\.html$/,""),n=0,b,b2;
+if(!d.querySelector("base")){b=d.createElement("base");b.href=R;d.head.appendChild(b);
+if(/\/a\/[^\/]+\.html$/.test(L.pathname)||/[?&](?!fbclid|gclid|utm_)[^=&]+/.test(L.search)||/llave=/.test(L.hash))H.className="np"}
+function add(js,u){var e=d.createElement(js?"script":"link");e.onerror=function(){w.__e(e)};if(js)e.src=u;else{e.onload=function(){w.__c&&w.__c()};e.rel="stylesheet";e.href=u}d.head.appendChild(e)}
+w.__e=function(e){var js=e.tagName=="SCRIPT",u=js?e.src:e.href;e.parentNode&&e.parentNode.removeChild(e);n++;
+setTimeout(function(){if(n%3)add(js,u);else fetch(R+"data/manifest.json",{cache:"reload"}).then(function(r){return r.json()}).then(function(m){w.__B.A=m.App;add(js,R+m.App[js?0:1])}).catch(function(){add(js,u)})},Math.min(1500*n,8000))};
+function letra(){if(!b2){b2=d.createElement("style");b2.textContent="@font-face{font-family:TF;src:url(fonts/bricolage.woff2) format(\"woff2\");font-weight:400 800;font-display:swap}";d.head.appendChild(b2)}}
+if(navigator.serviceWorker&&navigator.serviceWorker.controller)letra();
+w.__B={R:R,add:add,letra:letra}})(window,document)</script>
+<title>Packy Catalog</title>
+
+<link rel="manifest" href="app.webmanifest">
+<meta name="theme-color" content="#e8441f">
+<link rel="apple-touch-icon" href="images/icons/app-192.png?v=f5d28d08">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Packy Catalog">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Packy Catalog">
+<meta property="og:title" content="Packy Catalog">
+<meta property="og:description" content="">
+<meta name="description" content="">
+<meta property="og:url" content="https://packycatalog.github.io/">
+<link rel="icon" type="image/png" href="images/icons/fav.png?v=4e6a7fe6">
+<link rel="stylesheet" href="app.5adb96ef23.css" onerror="__e(this)">
+<link rel="preload" as="script" fetchpriority="low" href="app.2c92993496.js">
+<style>/*[data-theme=mercado]*/.np #cats,.np #hero,.np #home,.np #grid{visibility:hidden}</style>
+</head>
+<body>
+<div id="intro" style="--ibg:#e8441f;--ion:#f4f6fa" aria-hidden="true"><div class="inm"><b>Packy</b> Catalog</div><div class="il"></div></div>
+<script>(function(){var e=document.getElementById("intro");window.introOff=function(){};if(!e||e.hidden||!matchMedia("(display-mode:standalone),(display-mode:window-controls-overlay)").matches)return;
+ var mt=document.querySelector('meta[name="theme-color"]'),c0=mt&&mt.content;if(mt)mt.content=e.style.getPropertyValue("--ibg")||c0;
+ var t0=Date.now(),d=0;window.introOff=function(){if(d)return;d=1;setTimeout(function(){if(mt)mt.content=c0;e.classList.add("out");setTimeout(function(){e.remove()},400)},Math.max(0,1800-(Date.now()-t0)))};
+ setTimeout(window.introOff,8000)})()</script>
+<div id="note" hidden=""><div class="wrap"></div></div>
+<header>
+ <div class="wrap">
+  <div class="bar">
+   <button class="ic" id="backBtn" hidden="" aria-label="Atrás"></button>
+   <a class="brand" data-nav="" href="./" id="brand"><b>Packy</b> Catalog</a>
+   <div class="search" id="searchBox"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg><input id="q" type="search" placeholder="Buscar en el catálogo" autocomplete="off" enterkeyhint="search"><button type="button" class="qclr" id="qClr" data-qa="off" aria-label="Borrar búsqueda" hidden=""></button><button id="inst" hidden=""></button></div>
+   <a class="ic" id="gesBtn" data-nav="" href="./?gestion" hidden="" aria-label="Gestión del sitio" title="Gestión del sitio"></a>
+   <button class="ic" id="accBtn" hidden="" aria-label="Cuenta"></button>
+   <button class="ic" id="cartBtn" data-n="0" aria-label="Cesta"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"></circle><circle cx="18" cy="20" r="1.5"></circle><path d="M2 3h3l2.6 12h11L21 7H6.2"></path></svg></button><div id="accMenu" role="menu" hidden=""></div>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <div class="chips ovr" id="cats"><button class="chip on" data-cat="">Todos</button><button class="chip" data-cat="laptops">Laptops</button><button class="chip" data-cat="energia">Energía</button><button class="chip" data-cat="otros">Otros</button></div>
+ <section id="vList">
+  <div id="hero" data-hb="hero"><div class="hin"><p class="hk"></p><h1 class="ht"><b>Packy</b> Catalog</h1><p class="hs"></p></div><i></i><i></i></div>
+  <div id="home" hidden=""></div>
+  <div class="chips sm ovr" id="subs"><button class="chip" data-sub="accesorios">Accesorios</button><button class="chip" data-sub="gamer">Gamer</button><button class="chip" data-sub="pro">Pro</button><button class="chip" data-sub="bateria">Batería</button><button class="chip" data-sub="inversor">Inversor</button><button class="chip" data-sub="alarma">Alarma</button><button class="chip" data-sub="auricular">Auricular</button><button class="chip" data-sub="cables">Cables</button><button class="chip" data-sub="ram">RAM</button></div>
+  <h2 id="allh" hidden="">Todos los artículos</h2>
+  <div class="tools"><span class="qchips" id="qChip" hidden=""></span>
+   <select id="sort" aria-label="Ordenar por"><option value="new">Recientes</option><option value="asc">Más económicos</option><option value="desc">Más costosos</option></select></div>
+  <div id="qX" hidden=""></div>
+  <div class="grid" id="grid"><article class="card"><a class="pic" data-nav="" href="a/sensor-de-movimiento-solar-100db.html"><img decoding="async" width="400" height="300" alt="" data-iq="images/products/sensor-de-movimiento-solar-100db-0.webp?v=tqgcm3"><span class="b1">sellado</span></a><div class="info"><span class="kick">Alarma</span><a class="name" data-nav="" href="a/sensor-de-movimiento-solar-100db.html">Sensor de movimiento Solar 100DB</a><span class="feat">Alarma, Sirena, Luz IR</span><div class="row"><span class="price">$30<small class="cur">USD</small></span><button class="add" data-add="sensor-de-movimiento-solar-100db" aria-label="Cesta"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"></circle><circle cx="18" cy="20" r="1.5"></circle><path d="M2 3h3l2.6 12h11l1.2-4M15 3v6M12 6h6"></path></svg></button></div></div></article><article class="card"><a class="pic" data-nav="" href="a/gigabyte-aero-x16-rtx-5070-16-2k-ryzen-ai-7-350-32-a2btx6.html"><img decoding="async" width="400" height="300" alt="" data-iq="images/products/gigabyte-aero-x16-rtx-5070-16-2k-ryzen-ai-7-350-32-a2btx6-0.webp?v=tqdooj"><span class="b1">sellado</span></a><div class="info"><span class="kick">Gamer</span><a class="name" data-nav="" href="a/gigabyte-aero-x16-rtx-5070-16-2k-ryzen-ai-7-350-32-a2btx6.html">GIGABYTE AERO X16 RTX 5070, 16" 2K+, Ryzen AI 7 350, 32GB, 1TB</a><span class="feat">8GB GDDR7, 2K+ (2650x1600) 165Hz 400nits, DDR5 5600, 1WH93USC64AH</span><span class="pxl">Antes <s>$1,750</s></span><div class="row rb"><span class="price">$1,690<small class="cur">USD</small></span><button class="add" data-add="gigabyte-aero-x16-rtx-5070-16-2k-ryzen-ai-7-350-32-a2btx6" aria-label="Cesta"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"></circle><circle cx="18" cy="20" r="1.5"></circle><path d="M2 3h3l2.6 12h11l1.2-4M15 3v6M12 6h6"></path></svg></button></div></div></article><article class="card"><a class="pic" data-nav="" href="a/qidianfy-24v-200ah-lifepo4-lithium-battery.html"><img decoding="async" width="400" height="300" alt="" data-iq="images/products/qidianfy-24v-200ah-lifepo4-lithium-battery-0.webp?v=tpzpu6"><span class="b1">sellado</span></a><div class="info"><span class="kick">Batería</span><a class="name" data-nav="" href="a/qidianfy-24v-200ah-lifepo4-lithium-battery.html">Qidianfy 24V 200Ah LiFePO4 Lithium Battery</a><span class="feat"></span><span class="pxl">Antes <s>$1,000</s></span><div class="row rb"><span class="price">$970<small class="cur">USD</small></span><button class="add" data-add="qidianfy-24v-200ah-lifepo4-lithium-battery" aria-label="Cesta"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"></circle><circle cx="18" cy="20" r="1.5"></circle><path d="M2 3h3l2.6 12h11l1.2-4M15 3v6M12 6h6"></path></svg></button></div></div></article><article class="card"><a class="pic" data-nav="" href="a/glce-24v-314ah-lifepo4-battery-with-bluetooth.html"><img decoding="async" width="400" height="300" alt="" data-iq="images/products/glce-24v-314ah-lifepo4-battery-with-bluetooth-0.webp?v=tpzpto"><span class="b1">sellado</span></a><div class="info"><span class="kick">Batería</span><a class="name" data-nav="" href="a/glce-24v-314ah-lifepo4-battery-with-bluetooth.html">GLCE 24V 314Ah LiFePO4 Battery with Bluetooth</a><span class="feat">24V 300Ah/314Ah</span><div class="row"><span class="price">$1,450<small class="cur">USD</small></span><button class="add" data-add="glce-24v-314ah-lifepo4-battery-with-bluetooth" aria-label="Cesta"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"></circle><circle cx="18" cy="20" r="1.5"></circle><path d="M2 3h3l2.6 12h11l1.2-4M15 3v6M12 6h6"></path></svg></button></div></div></article><article class="card"><a class="pic" data-nav="" href="a/powmr-6500w-48v-a-120240vac-fase-dividida.html"><img decoding="async" width="400" height="300" alt="" data-iq="images/products/powmr-6500w-48v-a-120240vac-fase-dividida-0.webp?v=tomaqa"><span class="b1">sellado</span></a><div class="info"><span class="kick">Inversor</span><a class="name" data-nav="" href="a/powmr-6500w-48v-a-120240vac-fase-dividida.html">PowMr 6500W 48V a 120/240VAC Fase dividida</a><span class="feat"></span><div class="row"><span class="price">$1,000<small class="cur">USD</small></span><button class="add" data-add="powmr-6500w-48v-a-120240vac-fase-dividida" aria-label="Cesta"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"></circle><circle cx="18" cy="20" r="1.5"></circle><path d="M2 3h3l2.6 12h11l1.2-4M15 3v6M12 6h6"></path></svg></button></div></div></article><article class="card"><a class="pic" data-nav="" href="a/dell-16s-16fhd-touch-r7-ai-445-32gb-512ssd.html"><img decoding="async" width="400" height="300" alt="" data-iq="images/products/dell-16s-16fhd-touch-r7-ai-445-32gb-512ssd-0.webp?v=tno8nv"><span class="b1">sellado</span></a><div class="info"><span class="kick">Gamer</span><a class="name" data-nav="" href="a/dell-16s-16fhd-touch-r7-ai-445-32gb-512ssd.html">Dell 16S 16FHD+ Touch, R7 AI 445, 32GB, 512SSD</a><span class="feat">1920 x 1200, LPDDR5, LDS16265-A908BLU-PUS, Celestial Blue</span><div class="row"><span class="price">$1,050<small class="cur">USD</small></span><button class="add" data-add="dell-16s-16fhd-touch-r7-ai-445-32gb-512ssd" aria-label="Cesta"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"></circle><circle cx="18" cy="20" r="1.5"></circle><path d="M2 3h3l2.6 12h11l1.2-4M15 3v6M12 6h6"></path></svg></button></div></div></article><article class="card"><a class="pic" data-nav="" href="a/mouse-lenovo-300-inalmbrico.html"><img decoding="async" width="400" height="300" alt="" data-iq="images/products/mouse-lenovo-300-inalmbrico-0.webp?v=tnmd0i"><span class="b1">sellado</span></a><div class="info"><span class="kick">Accesorios</span><a class="name" data-nav="" href="a/mouse-lenovo-300-inalmbrico.html">Mouse Lenovo 300 Inalámbrico</a><span class="feat">Oficina, 56g, 3 botones, 1,000DPI</span><div class="row"><span class="price">$17<small class="cur">USD</small></span><button class="add" data-add="mouse-lenovo-300-inalmbrico" aria-label="Cesta"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"></circle><circle cx="18" cy="20" r="1.5"></circle><path d="M2 3h3l2.6 12h11l1.2-4M15 3v6M12 6h6"></path></svg></button></div></div></article><article class="card"><a class="pic" data-nav="" href="a/batera-humsienk-48v-100ah-rack.html"><img decoding="async" width="400" height="300" alt="" data-iq="images/products/batera-humsienk-48v-100ah-rack-0.webp?v=tnmd0h"><span class="b1">nuevo</span></a><div class="info"><span class="kick">Batería</span><a class="name" data-nav="" href="a/batera-humsienk-48v-100ah-rack.html">Batería Humsienk 48V 100Ah Rack</a><span class="feat">LiFePO4, 51.2V, 5120Wh, 100A DM, 50A DS, 100A CM, 20A CS, 6000 Cycles, LED Indicators, CAN, RS485, RS232, Pylon, Parallel x15, Bluetooth, Rack 3U, Breaker, DualPole, M8, IP20</span><span class="pxl">Antes <s>$1,100</s></span><div class="row rb"><span class="price">$1,050<small class="cur">USD</small></span><button class="add" data-add="batera-humsienk-48v-100ah-rack" aria-label="Cesta"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"></circle><circle cx="18" cy="20" r="1.5"></circle><path d="M2 3h3l2.6 12h11l1.2-4M15 3v6M12 6h6"></path></svg></button></div></div></article></div>
+  <div class="msg" id="state" hidden=""></div>
+ </section>
+ <section id="vProd" hidden=""></section>
+ <section id="vCart" hidden=""></section>
+ <section id="vBuild" hidden=""></section>
+ <section id="vX" hidden=""></section>
+ <section id="vAcc" hidden=""></section>
+</main>
+<footer id="contacto"><div class="wrap">
+ <div class="fcols" id="fCols"><div><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.6-3.2 7.9-8 9-4.8-1.1-8-4.4-8-9V6z"></path><path d="M8.8 12l2.3 2.3 4.2-4.3"></path></svg><span><b>Garantía</b><span>7 días de Garantía</span></span></div><div><svg viewBox="0 0 24 24"><path d="M2 6h11v10H2zM13 9h4.5L21 12.5V16h-8z"></path><circle cx="6.5" cy="17.5" r="1.8"></circle><circle cx="17" cy="17.5" r="1.8"></circle></svg><span><b>Envío</b><span>Servicio en toda la Habana.</span></span></div><div><svg viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"></rect><circle cx="12" cy="12" r="2.6"></circle><path d="M6 9.5v5M18 9.5v5"></path></svg><span><b>Pago</b><span>Cuando recibe los artículos.</span></span></div></div><div class="fline"><p id="fFoot" hidden=""></p><p id="fCopy">© 2026 Packy Catalog</p></div>
+</div></footer>
+<button id="top" hidden="" aria-label="Subir"></button>
+<button id="wa" aria-label="WhatsApp"><svg viewBox="-1.5 -1.5 27 27" style="fill:currentColor;stroke:none"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"></path></svg></button>
+<div id="acc" hidden=""><div class="box"></div></div>
+<div id="toast" hidden=""></div>
+<div id="zoom" hidden=""><img alt=""><button class="zn" id="zPr" aria-label="Anterior"></button><button class="zn" id="zNx" aria-label="Siguiente"></button><p id="zCap"></p><button aria-label="Cerrar"></button></div>
+<script>(function(w,d){var H=d.documentElement,B=w.__B,R=B.R,ok=0,tap={},typed="",iq=w.__iq={},S={},
+SK=new Array(7).join('<div class="card sk"></div>'),q=function(i){return d.getElementById(i)},ids=["cats","hero","home","grid"];
+B.A=["app.2c92993496.js", "app.5adb96ef23.css", "app.4826590050.js", "app.531f383ed4.css"];
+var nv=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0],cn=navigator.connection||{},ctl=navigator.serviceWorker&&navigator.serviceWorker.controller,
+slow=!ctl&&(/2g/.test(cn.effectiveType||"")||!!nv&&nv.responseStart>0&&performance.now()-nv.responseStart>700),nf=0;B.slow=slow;
+function off(){ids.forEach(function(i){var e=q(i);if(!S[i])S[i]=[e.innerHTML,e.hidden];e.innerHTML=i=="grid"?SK:"";if(i!="grid"&&i!="cats")e.hidden=true});if(!S.t)S.t=q("allh").hidden?0:1;q("allh").hidden=true}
+if(H.className=="np"){off();S={};H.className=""}
+function see(){if(ok)return;[].forEach.call(d.querySelectorAll("img[data-iq]"),function(g){var r=g.getBoundingClientRect(),u;
+if(slow&&nf||!r.width||g.closest("[aria-hidden=true]")||r.bottom<=0||r.top>=w.innerHeight||r.right<=0||r.left>=w.innerWidth)return;nf++;u=g.getAttribute("data-iq");g.removeAttribute("data-iq");
+g.addEventListener("load",function(){iq[u]=1});g.src=u})}
+function roll(){nf=0;see()}
+function pre(u,s){var l=d.createElement("link");l.rel="preload";l.as=s||"fetch";if(s){if(!slow)l.setAttribute("fetchpriority","low")}else l.crossOrigin="anonymous";l.href=R+u;d.head.appendChild(l)}
+var gone=0;function go(){if(gone)return;gone=1;B.half=B.A[2]?1:0;H.style.visibility="";B.add(1,R+B.A[0]);pre("data/manifest.json");pre("data/products-index.json");see()}
+if(B.A)go();else{w.__c=go;setTimeout(function(){H.style.visibility=""},12000);(function g(n){fetch(R+(ctl||n?"data/manifest.json":"data/app.json"),n?{cache:"reload"}:{}).then(function(r){return r.json()}).then(function(m){m=m.App;if(!m)throw 0;B.A=m;B.add(0,R+m[1]);pre(m[0],"script")}).catch(function(){setTimeout(function(){g(n+1)},Math.min(1500*(n+1),8000))})})(0)}
+function isA(u){return/\/a\/[^\/]+\.html$/.test(u.split(/[?#]/)[0])}
+function view(u){var a=isA(u),p=q("vProd");q("vList").hidden=a;p.hidden=!a;q("searchBox").hidden=q("cats").hidden=a;w.scrollTo(0,0);
+if(!a){if(u.split("#")[0]==R&&S.grid)ids.forEach(function(i){q(i).innerHTML=S[i][0];q(i).hidden=S[i][1];q("allh").hidden=!S.t});else if(u.split("#")[0]!=R)off();see();return}
+if(p._u==u)return;p._u=u;p.innerHTML='<div class="msg">Cargando…</div>';
+fetch(u).then(function(r){return r.text()}).then(function(t){if(ok||location.href!=u)return;var x=new DOMParser().parseFromString(t,"text/html").getElementById("vProd");if(x&&x.innerHTML){p.innerHTML=x.innerHTML;roll()}}).catch(function(){p._u=""})}
+function nav(u){history.pushState({n:((history.state||{}).n||0)+1},"",u);view(u)}
+d.addEventListener("click",function(e){if(ok||e.button||e.ctrlKey||e.metaKey||e.shiftKey||!e.target.closest)return;var t=e.target.closest("[data-add],#pAdd,#cartBtn,a[data-nav],[data-cat],[data-sub]"),k;if(!t)return;
+e.preventDefault();if(t.id=="cartBtn"){nav(R+"?cart=1");return}if(t.tagName=="A"){nav(t.href);return}
+["cat","sub"].forEach(function(n){if(t.hasAttribute("data-"+n))k="[data-"+n+'="'+t.getAttribute("data-"+n)+'"]'});
+if(k){for(var i in tap)if(/^.data-(cat|sub)/.test(i))delete tap[i];tap[k]=1;q("toast").textContent="Cargando…";q("toast").hidden=false;return}
+k=t.id?"#pAdd":'.card [data-add="'+t.getAttribute("data-add")+'"]';tap[k]=!tap[k];t.style.opacity=tap[k]?".5":""},true);
+d.addEventListener("input",function(e){if(!ok&&e.target.id=="q")typed=e.target.value},true);
+w.addEventListener("scroll",roll,{passive:true});w.addEventListener("resize",see);
+w.addEventListener("popstate",function(){if(!ok)view(location.href)});
+var o=w.introOff;w.introOff=function(){o&&o();if(ok||q("retry"))return;ok=B.ok=1;if(!slow||!B.half)B.letra();w.removeEventListener("scroll",roll);if(q("toast").textContent=="Cargando…")q("toast").hidden=true;
+Object.keys(tap).forEach(function(k){var b=tap[k]&&d.querySelector(k);if(b)b.click()});
+if(typed){q("q").value=typed;q("q").dispatchEvent(new Event("input",{bubbles:true}))}B.up&&B.up()}})(window,document)</script>
+
+
+</body></html>
